@@ -8,10 +8,10 @@
   
 - 👋 Hi, I’m Bom. I am a Software Engineer in NYC with a design background
 - 🎓 Studied Fashion & Graphic Design, studying Computer Science @ Queens College
-- 📖 My main languages are Python & React
+- 📖 My main languages are Java & React
 - 🌱 I’m currently learning everyday
 - 💕 I love to solve problems and to make a better answer
-- 🍷 Ask me anything about wines
+- 🍷 Ask me anything about wines & Whisky
 - ✍️ <strong>[PORTFOLIO](https://bomkim.info)</strong>
 
 <h3>🛠 SKILLS</h3>
