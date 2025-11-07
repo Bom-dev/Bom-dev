@@ -11,7 +11,7 @@
 - 📖 My main languages are Java & React
 - 🌱 I’m currently learning everyday
 - 💕 I love to solve problems and to make a better answer
-- 🍷 Ask me anything about wines & Whisky
+- 🍷 Ask me anything about wines & whisky
 - ✍️ <strong>[PORTFOLIO](https://bomkim.info)</strong>
 
 <h3>🛠 SKILLS</h3>
